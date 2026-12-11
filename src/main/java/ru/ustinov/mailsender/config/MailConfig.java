@@ -17,7 +17,7 @@ import java.util.Properties;
  * @since 08.01.2024
  */
 @Configuration
-@PropertySource("file:${CONF_DIR}config/mail.properties")
+@PropertySource("file:${CONF_DIR:}config/mail.properties")
 public class MailConfig {
 
     @Value("${mail.host}")
