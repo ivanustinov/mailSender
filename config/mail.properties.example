@@ -1,0 +1,15 @@
+# Скопируйте этот файл в config/mail.properties и заполните значения.
+# Реальный config/mail.properties в git не попадает (см. .gitignore).
+#
+# Логин и пароль можно не писать здесь: они берутся из переменных окружения
+# MAIL_USERNAME и MAIL_PASSWORD. Для Яндекс.Почты нужен пароль приложения,
+# а не основной пароль от аккаунта.
+
+mail.host=smtp.yandex.ru
+mail.port=465
+mail.username=${MAIL_USERNAME:}
+mail.password=${MAIL_PASSWORD:}
+mail.useSSL=true
+mail.useTLS=false
+mail.debug=false
+mail.fromName=VotingApp
